@@ -1,0 +1,39 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# UV lock files (optional, if you want to regenerate)
+uv.lock
+
+# Bytecode / cache
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Compiled packages
+*.egg-info/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.bak
